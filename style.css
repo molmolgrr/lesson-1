@@ -1,0 +1,25 @@
+container{
+    width: 100%;
+    margin: 0 auto;
+    grid-template-columns: repeat(2, 1fr);
+   }
+   
+
+
+   /* Planshet razmer min. 600px, max. 1024px */
+
+   @media(min-width: 600px) and (max-width: 1024px){
+    body{
+        background-color: blue;
+    }
+   }
+
+    /* Komputer, noutbuk razmeri min. 1024px */
+   @media(min-width:1024px){
+    body{
+        background-color: gray;
+    }
+    .card{
+        background-color: white;
+    }
+   }
